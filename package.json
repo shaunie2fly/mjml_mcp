@@ -1,0 +1,24 @@
+{
+  "name": "mjml-mcp-server",
+  "version": "1.0.0",
+  "description": "A comprehensive MCP server for MJML email template generation and compilation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": ["mcp", "mjml", "email", "template", "compilation"],
+  "author": "MJML MCP Server",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "mjml": "^4.15.0",
+    "fs-extra": "^11.2.0",
+    "zod": "^3.22.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
