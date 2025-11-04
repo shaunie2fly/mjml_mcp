@@ -2,6 +2,10 @@
 
 A comprehensive Model Context Protocol (MCP) server for MJML email template generation, compilation, and validation. This server provides powerful tools for creating professional email templates using the MJML markup language.
 
+<a href="https://glama.ai/mcp/servers/@shaunie2fly/mjml_mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@shaunie2fly/mjml_mcp/badge" alt="MJML Server MCP server" />
+</a>
+
 ## Features
 
 - **MJML Compilation**: Compile MJML to responsive HTML with advanced options
